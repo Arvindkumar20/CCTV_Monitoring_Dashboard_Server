@@ -412,7 +412,7 @@ app.use(cookieParser());
 
 // Option 1: Using the cors package with custom configuration
 const corsOptions = {
-  origin: 'http://localhost:5173', // Your frontend URL
+  origin: process.env.CORS_ORIGIN, // Your frontend URL
   methods: ['GET', 'HEAD', 'OPTIONS', 'POST', 'PUT', 'DELETE', 'PATCH'],
   allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
   credentials: true,
