@@ -131,7 +131,7 @@ const userSchema = new mongoose.Schema(
 // Indexes for performance
 userSchema.index({ email: 1, mobile: 1 });
 userSchema.index({ role: 1, isActive: 1 });
-userSchema.index({ "refreshTokens.expiresAt": 1 }, { expireAfterSeconds: 0 });
+// userSchema.index({ "refreshTokens.expiresAt": 1 }, { expireAfterSeconds: 0 });
 
 // Virtual for account lock status
 userSchema.virtual("isLocked").get(function () {
