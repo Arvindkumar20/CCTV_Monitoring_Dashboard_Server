@@ -1,0 +1,43 @@
+logLevel: info
+
+# =========================
+# RTSP
+# =========================
+
+rtsp: true
+rtspAddress: :8554
+
+# =========================
+# RTMP
+# =========================
+
+rtmp: true
+rtmpAddress: :1935
+
+# =========================
+# HLS
+# =========================
+
+hls: true
+hlsAddress: :8888
+
+hlsVariant: lowLatency
+hlsSegmentCount: 3
+hlsSegmentDuration: 1s
+
+# =========================
+# WebRTC
+# =========================
+
+webrtc: true
+webrtcAddress: :8889
+
+# WebRTC UDP listener
+webrtcLocalUDPAddress: :8189
+
+# =========================
+# SRT
+# =========================
+
+srt: true
+srtAddress: :8890
