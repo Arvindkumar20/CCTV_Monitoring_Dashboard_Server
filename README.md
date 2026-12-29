@@ -44,6 +44,8 @@ A secure and scalable CCTV Monitoring Dashboard built for real-time surveillance
   <img src="./screenshots/live.png" />
 </div>
 
+
+
 ## Status Legend
 
 | Status | Meaning |
