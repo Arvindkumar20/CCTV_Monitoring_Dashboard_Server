@@ -5,6 +5,44 @@ A secure and scalable CCTV Monitoring Dashboard built for real-time surveillance
 > **Note:** This README lists the features available in this software codebase. Some features are fully available, some require setup/configuration, and some are present but not fully working yet. Features marked as not fully working can be activated/completed later as needed.
 
 ---
+## for complete code and guidance contact me
+
+# Screenshots
+
+## Landing Page
+<div style="center" >
+  <img src="./screenshots/landing-page.png" />
+</div>
+
+## Dashboard Page
+<div style="center" >
+  <img src="./screenshots/dashboard.png" />
+</div>
+
+## Login Page
+<div style="center" >
+  <img src="./screenshots/login-page.png" />
+</div>
+
+## Category MGMT Page
+<div style="center" >
+  <img src="./screenshots/category-mgmt.png" />
+</div>
+
+## Camera MGMT Page
+<div style="center" >
+  <img src="./screenshots/camera-mgmt.png" />
+</div>
+
+## camera settings Page
+<div style="center" >
+  <img src="./screenshotscamera-settings.png" />
+</div>
+
+## Live Cameras 
+<div style="center" >
+  <img src="./screenshots/live.png" />
+</div>
 
 ## Status Legend
 
