@@ -36,7 +36,7 @@ A secure and scalable CCTV Monitoring Dashboard built for real-time surveillance
 
 ## camera settings Page
 <div style="center" >
-  <img src="./screenshotscamera-settings.png" />
+  <img src="./screenshots/camera-settings.png" />
 </div>
 
 ## Live Cameras 
@@ -64,11 +64,6 @@ A secure and scalable CCTV Monitoring Dashboard built for real-time surveillance
 ## Theme Settings  
 <div style="center" >
   <img src="./screenshots/theme-settings.png" />
-</div>
-
-## Profile Settings  
-<div style="center" >
-  <img src="./screenshots/profile-settings.png" />
 </div>
 
 ## Password Settings  
