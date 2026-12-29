@@ -45,6 +45,36 @@ A secure and scalable CCTV Monitoring Dashboard built for real-time surveillance
 </div>
 
 
+## Cameras Recording
+<div style="center" >
+  <img src="./screenshots/recording.png" />
+</div>
+
+
+## General Settings  
+<div style="center" >
+  <img src="./screenshots/general-settings.png" />
+</div>
+
+## Profile Settings  
+<div style="center" >
+  <img src="./screenshots/profile-settings.png" />
+</div>
+
+## Theme Settings  
+<div style="center" >
+  <img src="./screenshots/theme-settings.png" />
+</div>
+
+## Profile Settings  
+<div style="center" >
+  <img src="./screenshots/profile-settings.png" />
+</div>
+
+## Password Settings  
+<div style="center" >
+  <img src="./screenshots/system-settings.png" />
+</div>
 
 ## Status Legend
 
